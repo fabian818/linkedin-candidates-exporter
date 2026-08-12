@@ -1,0 +1,16 @@
+{
+  "name": "linkedin-applicants-scraper",
+  "version": "1.0.0",
+  "description": "Scraper de postulantes de LinkedIn",
+  "main": "scraper.js",
+  "type": "module",
+  "scripts": {
+    "start": "node scraper.js",
+    "install-browser": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.42.1",
+    "exceljs": "^4.4.0",
+    "dotenv": "^16.4.5"
+  }
+}

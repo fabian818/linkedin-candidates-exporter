@@ -1,0 +1,13 @@
+node_modules/
+.env
+playwright-state/
+downloads/
+output/
+logs/
+*.xlsx
+*.png
+debug_*.png
+error_*.png
+.DS_Store
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
